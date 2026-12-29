@@ -8,6 +8,8 @@ NAME=${1##*/}
 [ -d /usr/share/swirl-x/$NAME/schemas ] && export GSETTINGS_SCHEMA_DIR=/usr/share/swirl-x/$NAME/schemas
 SZ=$(/usr/bin/cat /home/user/.lx/screen 2> /dev/null)
 [ -n "$SZ" ] || SZ=1366x768
+# twice as wide: the main window on the left, dialogs on the right, so nothing covers anything
+W=${SZ%x*}; H=${SZ#*x}; SZ=$((W*2))x$H
 /usr/bin/Xvfb :$INST +iglx -screen 0 ${SZ}x24 -nolisten tcp -noreset > /system/debug/x-server$INST.txt 2>&1 &
 XPID=$!
 n=0
@@ -18,11 +20,8 @@ while [ $n -lt 60 ]; do
 done
 /usr/bin/swirl-clipd :$INST 2> /system/debug/clipd$INST.txt &
 CPID=$!
-( while :; do /usr/bin/xbridge /tmp/.X11-unix/X$INST >> /tmp/xb$INST.log 2>&1; /usr/bin/sleep 2; done ) &
+( while :; do /usr/bin/swirl-xwin $INST >> /tmp/xb$INST.log 2>&1; /usr/bin/sleep 2; done ) &
 BPID=$!
-# every window fills the screen, no second title bar
-/usr/bin/matchbox-window-manager -use_titlebar no > /system/debug/x-wm$INST.txt 2>&1 &
-WPID=$!
 /usr/bin/sleep 1
-"$@" > /system/debug/x-app-$NAME.txt 2>&1
-kill $WPID $CPID $BPID $XPID 2> /dev/null
+LD_PRELOAD=/usr/lib/swirl-nonroot.so "$@" > /system/debug/x-app-$NAME.txt 2>&1
+kill $CPID $BPID $XPID 2> /dev/null

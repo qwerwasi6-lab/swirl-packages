@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r176",
+ "version": "r177",
  "abi": 3,
  "date": "2026-12-29",
- "notes": "Linux apps can now run in their own window. After updating, install Mousepad from the Store.",
+ "notes": "Linux app windows like About and Save As are now real windows. Update Mousepad in the Store too.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -276,10 +276,10 @@
    "size": 626136
   },
   {
-   "path": "os/9d/9d14361d1e59065d94bcebb670ce5814b242413e",
+   "path": "os/b7/b74b462df807ae7b93a5fc6b928ddbddfc097116",
    "dest": "/system/apps/gui/gstore.elf",
-   "sha256": "9d14361d1e59065d94bcebb670ce5814b242413e4701ebb556fc841e626977f4",
-   "size": 440600
+   "sha256": "b74b462df807ae7b93a5fc6b928ddbddfc097116a3a13ec90bfa4a480d77c502",
+   "size": 449416
   },
   {
    "path": "os/dd/dd0ae9cf964bbd913cb86736b46d5225642944bc",
@@ -312,16 +312,16 @@
    "size": 594248
   },
   {
-   "path": "os/d3/d31bd4f73d7e850915b61c96a86edb3e2ccba897",
+   "path": "os/34/34bddc0c65a36656508d3ac7aa04daa4c6c86ef4",
    "dest": "/system/apps/gui/gxlinux.elf",
-   "sha256": "d31bd4f73d7e850915b61c96a86edb3e2ccba8979ef098d662ce1fdefc87950a",
-   "size": 58408
+   "sha256": "34bddc0c65a36656508d3ac7aa04daa4c6c86ef40ef5856d97312842a4086791",
+   "size": 289928
   },
   {
-   "path": "os/d3/d31bd4f73d7e850915b61c96a86edb3e2ccba897",
+   "path": "os/91/916dcded46a63d9419bea6c2682f0a083c85fad5",
    "dest": "/system/apps/gui/gxview.elf",
-   "sha256": "d31bd4f73d7e850915b61c96a86edb3e2ccba8979ef098d662ce1fdefc87950a",
-   "size": 58408
+   "sha256": "916dcded46a63d9419bea6c2682f0a083c85fad51ba8d22d9011d34867712bfa",
+   "size": 285424
   },
   {
    "path": "os/d1/d12444ac0957849a3353a3460d999ef3c6a0ea90",
