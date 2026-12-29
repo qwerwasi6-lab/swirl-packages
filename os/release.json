@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r174",
+ "version": "r175",
  "abi": 3,
  "date": "2026-12-29",
- "notes": "Swirl Store now shows app icons. After updating, press Check for updates in the Store.",
+ "notes": "The browser is now WebKitGTK, with its logo.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -24,10 +24,10 @@
    "size": 351458
   },
   {
-   "path": "os/f8/f8df7b5e0c3487dfdc9376d1df77726e4b1eaa1e",
+   "path": "os/fe/fe0235803434446ca2e1b22b81370d36e2a1cfc6",
    "dest": "/system/apps/desktop.elf",
-   "sha256": "f8df7b5e0c3487dfdc9376d1df77726e4b1eaa1ea9df7d1eee0df854a5b6d6f8",
-   "size": 1131464
+   "sha256": "fe0235803434446ca2e1b22b81370d36e2a1cfc67a18351e99b2402de2eb21eb",
+   "size": 1131240
   },
   {
    "path": "os/cc/cc7af0bee87efc07345355e4ab587ece2ec16b26",
@@ -180,10 +180,10 @@
    "size": 1196640
   },
   {
-   "path": "os/b0/b097c05e628e86a96cae937f6bf52b988ded4454",
+   "path": "os/91/913caac296466238e573c836f2451d906ce2bd7a",
    "dest": "/system/apps/gui/gabout.elf",
-   "sha256": "b097c05e628e86a96cae937f6bf52b988ded4454785e093948c830bda0b998ff",
-   "size": 538896
+   "sha256": "913caac296466238e573c836f2451d906ce2bd7abbf0adc30d3344c389623152",
+   "size": 538912
   },
   {
    "path": "os/d6/d6ef43c5226ef6df05fc32d9cca35b3345009883",
@@ -204,22 +204,22 @@
    "size": 422216
   },
   {
-   "path": "os/a9/a913eb9f653731aa9d5a2ad89221f4924d26b6a5",
+   "path": "os/96/964067bb1ed27c106f3545491b6716f05ca4a7c4",
    "dest": "/system/apps/gui/gdrvman.elf",
-   "sha256": "a913eb9f653731aa9d5a2ad89221f4924d26b6a51fccb5ac1050f946fd3b557e",
-   "size": 593792
+   "sha256": "964067bb1ed27c106f3545491b6716f05ca4a7c4ca7de6bbbf2921fa5cf2c920",
+   "size": 593824
   },
   {
-   "path": "os/a7/a7fac76d2807c2e7e4728df6d45e44d8c5b8cdc5",
+   "path": "os/39/39df0ab898a0006e25480acb76d24be525deac7d",
    "dest": "/system/apps/gui/gdrvprop.elf",
-   "sha256": "a7fac76d2807c2e7e4728df6d45e44d8c5b8cdc575476b27821408e58a54b5e6",
-   "size": 579328
+   "sha256": "39df0ab898a0006e25480acb76d24be525deac7da492c90c396208c22cbe4264",
+   "size": 579392
   },
   {
-   "path": "os/44/44f4d317fe1b916394076cdf2e394143a40ee2c0",
+   "path": "os/0b/0b30f2b664eb948f1c3617fd6dccdec51dc5ee47",
    "dest": "/system/apps/gui/geditor.elf",
-   "sha256": "44f4d317fe1b916394076cdf2e394143a40ee2c0d2bdfeaea03b7ac155fb6c28",
-   "size": 598104
+   "sha256": "0b30f2b664eb948f1c3617fd6dccdec51dc5ee471c80115a1a4d0e8f874afccf",
+   "size": 598136
   },
   {
    "path": "os/22/22b88b8dcd630683ffdbf3b292a86903ae3e73ad",
@@ -228,10 +228,10 @@
    "size": 418312
   },
   {
-   "path": "os/e8/e80ccaf01504e6bb71e50ff03bbb0586f1c4fe95",
+   "path": "os/e6/e666b50d85d30fe3dd8a43bcf6fc06583f0a8ade",
    "dest": "/system/apps/gui/gfiles.elf",
-   "sha256": "e80ccaf01504e6bb71e50ff03bbb0586f1c4fe9526bda2d9f3489736370d36d4",
-   "size": 980160
+   "sha256": "e666b50d85d30fe3dd8a43bcf6fc06583f0a8ade13e4493b953b6a5db211870f",
+   "size": 980192
   },
   {
    "path": "os/c5/c5b2a7840f98222f695e57c01fe9e9f0036d2aba",
@@ -264,15 +264,15 @@
    "size": 195368
   },
   {
-   "path": "os/85/855ae0005e4b7ec7a8fa747d5d7045b1bb38fe32",
+   "path": "os/83/833097b94a7da65bc74b1baa75f01a9882c516d7",
    "dest": "/system/apps/gui/gsettings.elf",
-   "sha256": "855ae0005e4b7ec7a8fa747d5d7045b1bb38fe326aec9126bd3db9043ec70846",
-   "size": 1032792
+   "sha256": "833097b94a7da65bc74b1baa75f01a9882c516d765bc4b2f61db00fde0dadf74",
+   "size": 1032824
   },
   {
-   "path": "os/63/63378a4d77c61a05622605d25764e09d3238569a",
+   "path": "os/49/49255f9a0f1498e01f3c329c1b7eda4da4f9fb6e",
    "dest": "/system/apps/gui/gsetup.elf",
-   "sha256": "63378a4d77c61a05622605d25764e09d3238569afd71e879e7bcdea809eeb070",
+   "sha256": "49255f9a0f1498e01f3c329c1b7eda4da4f9fb6e5b8588187d32a68dc69f06a1",
    "size": 626136
   },
   {
@@ -282,10 +282,10 @@
    "size": 440600
   },
   {
-   "path": "os/03/03220326083d4b29e9683937849835012c82a5c8",
+   "path": "os/dd/dd0ae9cf964bbd913cb86736b46d5225642944bc",
    "dest": "/system/apps/gui/gtaskman.elf",
-   "sha256": "03220326083d4b29e9683937849835012c82a5c8769734d3f9e5e660971d6a96",
-   "size": 576400
+   "sha256": "dd0ae9cf964bbd913cb86736b46d5225642944bc0fac451d1b48f89c142de212",
+   "size": 576432
   },
   {
    "path": "os/86/868a2b91b9e9901aac7f0cbbd8273d7ad961c82d",
@@ -294,10 +294,10 @@
    "size": 75800
   },
   {
-   "path": "os/5a/5ab6c397894bdb868d10f4013d5e57d6174657af",
+   "path": "os/08/088607a6c3b4f716a32aeca9127d070dff10120f",
    "dest": "/system/apps/gui/gterm.elf",
-   "sha256": "5ab6c397894bdb868d10f4013d5e57d6174657affea3aa64cca4fc4a1a92ec4e",
-   "size": 687256
+   "sha256": "088607a6c3b4f716a32aeca9127d070dff10120fb55f2e4cad9134e5048912c5",
+   "size": 687288
   },
   {
    "path": "os/44/448f05c3d629c4bea81ef35e0a22f5c358aeed1d",
@@ -306,15 +306,15 @@
    "size": 287240
   },
   {
-   "path": "os/e1/e1b9bf45a12d566c3df6fd7969c6b2758800eb3d",
+   "path": "os/e5/e55965591c629174874c99fd8fb0d80110fb2e7f",
    "dest": "/system/apps/gui/gwadinst.elf",
-   "sha256": "e1b9bf45a12d566c3df6fd7969c6b2758800eb3d7ee4c0bd9d2c4d76f5eebca3",
-   "size": 594216
+   "sha256": "e55965591c629174874c99fd8fb0d80110fb2e7fe3306888404600fcf0674805",
+   "size": 594248
   },
   {
-   "path": "os/75/75910675ff9a9148363ce8a3d0f4298a8776c4ed",
+   "path": "os/78/78601a7e2965d2b08f9f61d8556f89f0b4576e24",
    "dest": "/system/apps/gui/gxview.elf",
-   "sha256": "75910675ff9a9148363ce8a3d0f4298a8776c4ed0b120a2c6fa6567f8ff23b36",
+   "sha256": "78601a7e2965d2b08f9f61d8556f89f0b4576e2492d00125966a58d92fa1b70e",
    "size": 57984
   },
   {
@@ -456,6 +456,12 @@
    "size": 6575
   },
   {
+   "path": "os/a6/a6cb174e642de07d75a70c2da0c8ec834608fd5b",
+   "dest": "/system/apps/icons/webkitgtk.png",
+   "sha256": "a6cb174e642de07d75a70c2da0c8ec834608fd5be3461936363e2f6966c55070",
+   "size": 15583
+  },
+  {
    "path": "os/d2/d2750028abd9070e00dd281c21cb38cbe0a4c185",
    "dest": "/system/apps/registry/about.app",
    "sha256": "d2750028abd9070e00dd281c21cb38cbe0a4c185993ae37f32375b633c1f9b8b",
@@ -558,10 +564,10 @@
    "size": 132
   },
   {
-   "path": "os/f3/f3ab577b2295e5752a18eb6ac323b348de666e0d",
+   "path": "os/98/983767100a3062f431f09f3fdf72b164d15ea175",
    "dest": "/system/apps/registry/web.app",
-   "sha256": "f3ab577b2295e5752a18eb6ac323b348de666e0d85fa8da0ea35fc1eaeec96fe",
-   "size": 204
+   "sha256": "983767100a3062f431f09f3fdf72b164d15ea17533d2d77e25efc8b37e447111",
+   "size": 227
   },
   {
    "path": "os/9d/9dca8bdc6000508af646366e7fed5de442fae266",
@@ -899,10 +905,10 @@
    "size": 249
   },
   {
-   "path": "os/04/04d78b2789f708282f036d5b3579bd44d00696f3",
+   "path": "os/0b/0b0f01ee12dbd9ad127130a495cb23160e1e986e",
    "dest": "/system/gterm/gltest.json",
-   "sha256": "04d78b2789f708282f036d5b3579bd44d00696f36ba7cee0cbdd2929c79a4ddd",
-   "size": 761
+   "sha256": "0b0f01ee12dbd9ad127130a495cb23160e1e986eb8da759060424c01cbc3bc8d",
+   "size": 759
   },
   {
    "path": "os/0e/0e6e51f7f4282f7a30d302d2e5e0df8df0bd1e6c",
