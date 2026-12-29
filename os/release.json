@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r178",
+ "version": "r179",
  "abi": 3,
  "date": "2026-12-29",
- "notes": "Fixes the Store going offline when the package list gets big.",
+ "notes": "Fixes r178's installer not starting.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -126,9 +126,9 @@
    "size": 9776
   },
   {
-   "path": "os/44/44bfc1c8bc1e304fd2da7c9be994e47235121cfb",
+   "path": "os/9c/9c2c97b8d1b51cccf066365a3eb95ef24d616fcb",
    "dest": "/system/apps/spm.elf",
-   "sha256": "44bfc1c8bc1e304fd2da7c9be994e47235121cfb6c7f30c597a1c369d990811a",
+   "sha256": "9c2c97b8d1b51cccf066365a3eb95ef24d616fcb51b8fc38dea046a166b685e5",
    "size": 585744
   },
   {
