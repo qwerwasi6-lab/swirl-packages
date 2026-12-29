@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r172",
+ "version": "r173",
  "abi": 3,
  "date": "2026-12-29",
- "notes": "Lock screen (Super+L, password in Settings > Sleep). New Open/Save window for apps. Win+I now opens Settings.",
+ "notes": "Permissions with sudo, Recycle Bin, folder delete confirm window, Lock Screen tab in Settings.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -24,10 +24,10 @@
    "size": 351458
   },
   {
-   "path": "os/27/2760172aa343f3d04d528e6c5feeb6fd3b31274b",
+   "path": "os/f8/f8df7b5e0c3487dfdc9376d1df77726e4b1eaa1e",
    "dest": "/system/apps/desktop.elf",
-   "sha256": "2760172aa343f3d04d528e6c5feeb6fd3b31274b98c84b2cbd653220896c5eec",
-   "size": 1121040
+   "sha256": "f8df7b5e0c3487dfdc9376d1df77726e4b1eaa1ea9df7d1eee0df854a5b6d6f8",
+   "size": 1131464
   },
   {
    "path": "os/cc/cc7af0bee87efc07345355e4ab587ece2ec16b26",
@@ -126,10 +126,10 @@
    "size": 9776
   },
   {
-   "path": "os/ec/ecb80382b04629e6ca09533c08a27c5036cbd13f",
+   "path": "os/62/62bc9416489d640034360395c4cd1fb82822e347",
    "dest": "/system/apps/spm.elf",
-   "sha256": "ecb80382b04629e6ca09533c08a27c5036cbd13f597aff4093ce18be96aa7fc6",
-   "size": 585680
+   "sha256": "62bc9416489d640034360395c4cd1fb82822e347cea745c4bea84e0f8f94889f",
+   "size": 585720
   },
   {
    "path": "os/6b/6bcc1bee3bb778d95ed74e4a1fa161376609f67e",
@@ -198,6 +198,12 @@
    "size": 66816
   },
   {
+   "path": "os/55/551b498190935e72883005d71c78a82ed7de1818",
+   "dest": "/system/apps/gui/gconfirm.elf",
+   "sha256": "551b498190935e72883005d71c78a82ed7de1818f4313d47f914622009b6e7dd",
+   "size": 422216
+  },
+  {
    "path": "os/a9/a913eb9f653731aa9d5a2ad89221f4924d26b6a5",
    "dest": "/system/apps/gui/gdrvman.elf",
    "sha256": "a913eb9f653731aa9d5a2ad89221f4924d26b6a51fccb5ac1050f946fd3b557e",
@@ -222,10 +228,10 @@
    "size": 418312
   },
   {
-   "path": "os/c2/c2a29d1dcee33e85592b4a2236c961b6d42257be",
+   "path": "os/e8/e80ccaf01504e6bb71e50ff03bbb0586f1c4fe95",
    "dest": "/system/apps/gui/gfiles.elf",
-   "sha256": "c2a29d1dcee33e85592b4a2236c961b6d42257be7fba20cbd016301b6da453f6",
-   "size": 971696
+   "sha256": "e80ccaf01504e6bb71e50ff03bbb0586f1c4fe9526bda2d9f3489736370d36d4",
+   "size": 980160
   },
   {
    "path": "os/c5/c5b2a7840f98222f695e57c01fe9e9f0036d2aba",
@@ -258,10 +264,10 @@
    "size": 195368
   },
   {
-   "path": "os/bb/bb2cb46d888770ae1bcbc853a0892d9b9ba2b395",
+   "path": "os/85/855ae0005e4b7ec7a8fa747d5d7045b1bb38fe32",
    "dest": "/system/apps/gui/gsettings.elf",
-   "sha256": "bb2cb46d888770ae1bcbc853a0892d9b9ba2b39541925df758285e6db62d30be",
-   "size": 1032760
+   "sha256": "855ae0005e4b7ec7a8fa747d5d7045b1bb38fe326aec9126bd3db9043ec70846",
+   "size": 1032792
   },
   {
    "path": "os/63/63378a4d77c61a05622605d25764e09d3238569a",
@@ -288,9 +294,9 @@
    "size": 75800
   },
   {
-   "path": "os/0d/0df686fb6dc1c5a2db330ba72395547b7ecda6c3",
+   "path": "os/5a/5ab6c397894bdb868d10f4013d5e57d6174657af",
    "dest": "/system/apps/gui/gterm.elf",
-   "sha256": "0df686fb6dc1c5a2db330ba72395547b7ecda6c3fd631d32ac1f54059e59ee45",
+   "sha256": "5ab6c397894bdb868d10f4013d5e57d6174657affea3aa64cca4fc4a1a92ec4e",
    "size": 687256
   },
   {
@@ -564,10 +570,10 @@
    "size": 100
   },
   {
-   "path": "os/81/81c8c432adcdf71e22535be13394c6637d7c848c",
+   "path": "os/26/2606885ddab0219379f35a25f1df2cc0f4063dcd",
    "dest": "/system/boot/swirlcore.boot.elf",
-   "sha256": "81c8c432adcdf71e22535be13394c6637d7c848cafe51b1992d3808428128254",
-   "size": 983960
+   "sha256": "2606885ddab0219379f35a25f1df2cc0f4063dcdc33c1bda01d1833d29a0d090",
+   "size": 984176
   },
   {
    "path": "os/82/82a140def807217c92dc9172603066a878a66439",
