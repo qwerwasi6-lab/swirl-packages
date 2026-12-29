@@ -1,6 +1,6 @@
 {
  "name": "mousepad",
- "version": "0.6.1.2",
+ "version": "0.6.1.3",
  "description": "Simple, fast text editor.",
  "author": "Xfce",
  "title": "Mousepad",
@@ -11,7 +11,7 @@
  "license": "GPL-2.0-or-later",
  "color": "2E86E0",
  "glyph": "",
- "launch": "/system/apps/gui/gxlinux.elf",
+ "launch": "/system/apps/gui/x-mousepad.elf",
  "menu": "Accessories",
  "deps": [
   "browser"
@@ -73,6 +73,10 @@
   {
    "src": "f/linux/usr/bin/swirl-xwin",
    "dest": "/linux/usr/bin/swirl-xwin"
+  },
+  {
+   "src": "launcher.elf",
+   "dest": "/system/apps/gui/x-mousepad.elf"
   },
   {
    "src": "mousepad.app",

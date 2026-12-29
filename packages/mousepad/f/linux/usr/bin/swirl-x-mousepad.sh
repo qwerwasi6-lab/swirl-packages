@@ -1,11 +1,16 @@
 #!/usr/bin/dash
 # swirl-x.sh INST PROGRAM [ARGS] - run one Linux program on its own X display :INST (shown by gxlinux)
+OPEN=; if [ "$1" = open ]; then OPEN=1; shift; fi
 INST=$1; shift
 export SWIRL_INST=$INST DISPLAY=:$INST HOME=/home/user GDK_BACKEND=x11 NO_AT_BRIDGE=1 GSETTINGS_BACKEND=memory
 export GIO_MODULE_DIR=/usr/lib/x86_64-linux-gnu/gio/modules SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
 export LIBGL_DRIVERS_PATH=/usr/lib/x86_64-linux-gnu/dri MESA_LOADER_DRIVER_OVERRIDE=swrast LIBGL_ALWAYS_SOFTWARE=1 LP_NUM_THREADS=0
 NAME=${1##*/}
 [ -d /usr/share/swirl-x/$NAME/schemas ] && export GSETTINGS_SCHEMA_DIR=/usr/share/swirl-x/$NAME/schemas
+# the file to open, if any (kept in a file so that spaces survive)
+FILE=$(/usr/bin/cat /home/user/.lx/file$INST 2> /dev/null)
+if [ -n "$FILE" ]; then set -- "$@" "$FILE"; fi
+if [ -n "$OPEN" ]; then LD_PRELOAD=/usr/lib/swirl-nonroot.so exec "$@"; fi
 SZ=$(/usr/bin/cat /home/user/.lx/screen 2> /dev/null)
 [ -n "$SZ" ] || SZ=1366x768
 # twice as wide: the main window on the left, dialogs on the right, so nothing covers anything
