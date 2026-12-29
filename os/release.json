@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r175",
+ "version": "r176",
  "abi": 3,
  "date": "2026-12-29",
- "notes": "The browser is now WebKitGTK, with its logo.",
+ "notes": "Linux apps can now run in their own window. After updating, install Mousepad from the Store.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -24,10 +24,10 @@
    "size": 351458
   },
   {
-   "path": "os/fe/fe0235803434446ca2e1b22b81370d36e2a1cfc6",
+   "path": "os/ce/cee8f894390b0ef5e33e6d15c6fbde0629e1dd47",
    "dest": "/system/apps/desktop.elf",
-   "sha256": "fe0235803434446ca2e1b22b81370d36e2a1cfc67a18351e99b2402de2eb21eb",
-   "size": 1131240
+   "sha256": "cee8f894390b0ef5e33e6d15c6fbde0629e1dd47d64bfe41650934b787ef72f9",
+   "size": 1131560
   },
   {
    "path": "os/cc/cc7af0bee87efc07345355e4ab587ece2ec16b26",
@@ -312,10 +312,16 @@
    "size": 594248
   },
   {
-   "path": "os/78/78601a7e2965d2b08f9f61d8556f89f0b4576e24",
+   "path": "os/d3/d31bd4f73d7e850915b61c96a86edb3e2ccba897",
+   "dest": "/system/apps/gui/gxlinux.elf",
+   "sha256": "d31bd4f73d7e850915b61c96a86edb3e2ccba8979ef098d662ce1fdefc87950a",
+   "size": 58408
+  },
+  {
+   "path": "os/d3/d31bd4f73d7e850915b61c96a86edb3e2ccba897",
    "dest": "/system/apps/gui/gxview.elf",
-   "sha256": "78601a7e2965d2b08f9f61d8556f89f0b4576e2492d00125966a58d92fa1b70e",
-   "size": 57984
+   "sha256": "d31bd4f73d7e850915b61c96a86edb3e2ccba8979ef098d662ce1fdefc87950a",
+   "size": 58408
   },
   {
    "path": "os/d1/d12444ac0957849a3353a3460d999ef3c6a0ea90",

@@ -1,0 +1,150 @@
+{
+ "name": "mousepad",
+ "version": "0.6.1",
+ "description": "Simple, fast text editor.",
+ "author": "Xfce",
+ "title": "Mousepad",
+ "category": "Apps",
+ "tagline": "Simple, fast text editor.",
+ "long": "Mousepad, the Linux version, running in its own RadixOS window.",
+ "publisher": "Xfce",
+ "license": "GPL-2.0-or-later",
+ "color": "2E86E0",
+ "glyph": "",
+ "launch": "/system/apps/gui/gxlinux.elf",
+ "menu": "Accessories",
+ "deps": [
+  "browser"
+ ],
+ "logo": "logo.png",
+ "files": [
+  {
+   "src": "f/linux/etc/matchbox/kbdconfig",
+   "dest": "/linux/etc/matchbox/kbdconfig"
+  },
+  {
+   "src": "f/linux/usr/share/themes/Default/gtk-3.0/gtk-keys.css",
+   "dest": "/linux/usr/share/themes/Default/gtk-3.0/gtk-keys.css"
+  },
+  {
+   "src": "f/linux/usr/share/themes/Default/matchbox/acceptbutton.xpm",
+   "dest": "/linux/usr/share/themes/Default/matchbox/acceptbutton.xpm"
+  },
+  {
+   "src": "f/linux/usr/share/themes/Default/matchbox/closebutton.xpm",
+   "dest": "/linux/usr/share/themes/Default/matchbox/closebutton.xpm"
+  },
+  {
+   "src": "f/linux/usr/share/themes/Default/matchbox/menubutton.xpm",
+   "dest": "/linux/usr/share/themes/Default/matchbox/menubutton.xpm"
+  },
+  {
+   "src": "f/linux/usr/share/themes/Default/matchbox/theme.desktop",
+   "dest": "/linux/usr/share/themes/Default/matchbox/theme.desktop"
+  },
+  {
+   "src": "f/linux/usr/share/themes/Default/matchbox/theme.xml",
+   "dest": "/linux/usr/share/themes/Default/matchbox/theme.xml"
+  },
+  {
+   "src": "f/linux/usr/share/icons/hicolor/48x48/apps/org.xfce.mousepad.png",
+   "dest": "/linux/usr/share/icons/hicolor/48x48/apps/org.xfce.mousepad.png"
+  },
+  {
+   "src": "f/linux/usr/share/swirl-x/mousepad/schemas/gschemas.compiled",
+   "dest": "/linux/usr/share/swirl-x/mousepad/schemas/gschemas.compiled"
+  },
+  {
+   "src": "f/linux/usr/share/matchbox/mbnoapp.xpm",
+   "dest": "/linux/usr/share/matchbox/mbnoapp.xpm"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libXft.so.2",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libXft.so.2"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libXft.so.2.3.6",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libXft.so.2.3.6"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libgspell-1.so.2",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libgspell-1.so.2"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libgspell-1.so.2.3.2",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libgspell-1.so.2.3.2"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libgtksourceview-4.so.0",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libgtksourceview-4.so.0"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libgtksourceview-4.so.0.0.0",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libgtksourceview-4.so.0.0.0"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libmb.so.1",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libmb.so.1"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libmb.so.1.0.9",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libmb.so.1.0.9"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libmousepad.so.0",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libmousepad.so.0"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libmousepad.so.0.0.0",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libmousepad.so.0.0.0"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libpangoxft-1.0.so.0",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libpangoxft-1.0.so.0"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libpangoxft-1.0.so.0.5200.1",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libpangoxft-1.0.so.0.5200.1"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libstartup-notification-1.so.0",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libstartup-notification-1.so.0"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libstartup-notification-1.so.0.0.0",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libstartup-notification-1.so.0.0.0"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libxcb-util.so.1",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libxcb-util.so.1"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/libxcb-util.so.1.0.0",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/libxcb-util.so.1.0.0"
+  },
+  {
+   "src": "f/linux/usr/lib/x86_64-linux-gnu/mousepad/plugins/libmousepad-plugin-gspell.so",
+   "dest": "/linux/usr/lib/x86_64-linux-gnu/mousepad/plugins/libmousepad-plugin-gspell.so"
+  },
+  {
+   "src": "f/linux/usr/bin/matchbox-window-manager",
+   "dest": "/linux/usr/bin/matchbox-window-manager"
+  },
+  {
+   "src": "f/linux/usr/bin/mousepad",
+   "dest": "/linux/usr/bin/mousepad"
+  },
+  {
+   "src": "f/linux/usr/bin/swirl-x-mousepad.sh",
+   "dest": "/linux/usr/bin/swirl-x-mousepad.sh"
+  },
+  {
+   "src": "mousepad.app",
+   "dest": "/system/apps/registry/mousepad.app"
+  },
+  {
+   "src": "logo.png",
+   "dest": "/system/apps/icons/mousepad.png"
+  }
+ ]
+}
