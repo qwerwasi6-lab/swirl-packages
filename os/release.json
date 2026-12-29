@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r177",
+ "version": "r178",
  "abi": 3,
  "date": "2026-12-29",
- "notes": "Linux app windows like About and Save As are now real windows. Update Mousepad in the Store too.",
+ "notes": "Fixes the Store going offline when the package list gets big.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -126,9 +126,9 @@
    "size": 9776
   },
   {
-   "path": "os/7b/7b7b9cd2fc00406291b5a96be8f0e0a73ba4aae8",
+   "path": "os/44/44bfc1c8bc1e304fd2da7c9be994e47235121cfb",
    "dest": "/system/apps/spm.elf",
-   "sha256": "7b7b9cd2fc00406291b5a96be8f0e0a73ba4aae8a09fb1158a8da058397ebfa2",
+   "sha256": "44bfc1c8bc1e304fd2da7c9be994e47235121cfb6c7f30c597a1c369d990811a",
    "size": 585744
   },
   {
