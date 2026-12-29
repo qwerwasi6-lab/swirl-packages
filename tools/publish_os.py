@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""publish_os.py - publish a SwirlOS system release into this registry.
+"""publish_os.py - publish a RadixOS system release into this registry.
 
     python3 tools/publish_os.py --stage <swirlos>/build/content_stage \\
             --notes "What changed, in a sentence or two."
@@ -33,7 +33,7 @@ def main():
         sys.exit(f"publish_os: {tsv} not found - build SwirlOS first")
     lines = open(tsv).read().splitlines()
     head = lines[0].split("\t")
-    if head[0] != "#swirlos":
+    if head[0] != "#radixos":
         sys.exit("publish_os: bad manifest header")
     version = head[1]
     abi = int(head[2].split("=")[1])
@@ -59,7 +59,7 @@ def main():
             e["keep"] = 1
         files.append(e)
 
-    rel = {"name": "SwirlOS", "version": version, "abi": abi,
+    rel = {"name": "RadixOS", "version": version, "abi": abi,
            "date": datetime.date.today().isoformat(), "notes": a.notes, "files": files}
     os.makedirs(blobdir, exist_ok=True)
     with open(os.path.join(blobdir, "release.json"), "w") as f:

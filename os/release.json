@@ -1,20 +1,20 @@
 {
- "name": "SwirlOS",
- "version": "r216",
+ "name": "RadixOS",
+ "version": "r171",
  "abi": 3,
- "date": "2026-11-19",
- "notes": "The file picker fills its window (no frame inside a frame).",
+ "date": "2026-12-29",
+ "notes": "First RadixOS system update: Software Update is switched back on.",
  "files": [
   {
-   "path": "os/63/63320282b00b8d576b718bdeb9955bdfe1a94ec9",
+   "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
    "dest": "/system/LICENSE.txt",
-   "sha256": "63320282b00b8d576b718bdeb9955bdfe1a94ec93c673884f8e6c41f8c454507",
+   "sha256": "3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8ec9dd66141b9fdd8c5dc47c0b",
    "size": 1326
   },
   {
-   "path": "os/7e/7eac1ad1bc5ac61f8d3f727a87cd61a126401d4f",
+   "path": "os/97/9743ecacbe40c90bded885ff7588444c34f775d7",
    "dest": "/system/apps/apps.txt",
-   "sha256": "7eac1ad1bc5ac61f8d3f727a87cd61a126401d4f1c17da0863519dc7e48d58e7",
+   "sha256": "9743ecacbe40c90bded885ff7588444c34f775d770497a30954be7761b8ea828",
    "size": 3511
   },
   {
@@ -24,34 +24,34 @@
    "size": 351458
   },
   {
-   "path": "os/b9/b9642277c0a62ff9e488897d42d9a628989aa09e",
+   "path": "os/d2/d2ecb22e2750511bfff1e25853e49001307ca76c",
    "dest": "/system/apps/desktop.elf",
-   "sha256": "b9642277c0a62ff9e488897d42d9a628989aa09effbef92c9de6b2a826cac7e1",
-   "size": 1141400
+   "sha256": "d2ecb22e2750511bfff1e25853e49001307ca76c68992de9262357f0e7c8557f",
+   "size": 1111472
   },
   {
-   "path": "os/e2/e21d90c66541ace124567386a446d1d58107a20f",
+   "path": "os/cc/cc7af0bee87efc07345355e4ab587ece2ec16b26",
    "dest": "/system/apps/doom.elf",
-   "sha256": "e21d90c66541ace124567386a446d1d58107a20f9bd6b9a738cfb6bed8a871cb",
-   "size": 2136272
+   "sha256": "cc7af0bee87efc07345355e4ab587ece2ec16b26b772b6390fcc66d6b58f22c0",
+   "size": 2136304
   },
   {
-   "path": "os/17/1791f9e591a8539a4bcbbcc49fb7be3e89e2db8e",
+   "path": "os/f0/f05bf8edf45f6fc6acb60e12448a61c68815c0a4",
    "dest": "/system/apps/files.elf",
-   "sha256": "1791f9e591a8539a4bcbbcc49fb7be3e89e2db8ed9dabb218f60343bd80281ba",
-   "size": 18600
+   "sha256": "f05bf8edf45f6fc6acb60e12448a61c68815c0a4ba920ce17128868612c8d1b7",
+   "size": 18632
   },
   {
-   "path": "os/f9/f9299608830805973c124d54d31459d960bb92ae",
+   "path": "os/d1/d1da332dacf4140d1cde923326d713282d8410ea",
    "dest": "/system/apps/gamedemo.elf",
-   "sha256": "f9299608830805973c124d54d31459d960bb92aef046d4c87838b5a34fcfb4d6",
-   "size": 23576
+   "sha256": "d1da332dacf4140d1cde923326d713282d8410eaf10ea8eb6a299efad5c1bda3",
+   "size": 23608
   },
   {
-   "path": "os/ba/ba733bc57b57fba542205aefefd3a681f159889c",
+   "path": "os/90/900ed2142629a14b3ce51a5899ecad06b0826d4f",
    "dest": "/system/apps/gametest.elf",
-   "sha256": "ba733bc57b57fba542205aefefd3a681f159889c9c79586efb911969231a58b4",
-   "size": 91504
+   "sha256": "900ed2142629a14b3ce51a5899ecad06b0826d4f857c70656606569d133345d7",
+   "size": 91536
   },
   {
    "path": "os/fe/feedf2a2b146007d90aad5d7e949ad3595c89667",
@@ -60,16 +60,16 @@
    "size": 255146
   },
   {
-   "path": "os/5d/5d1f745d7e05aa8841a19ba512634b4df3310d86",
+   "path": "os/f3/f38199125116b9f886486bf85593e9d005288aae",
    "dest": "/system/apps/gltest.elf",
-   "sha256": "5d1f745d7e05aa8841a19ba512634b4df3310d8635d5d9be2529354b65cc42d7",
-   "size": 19496
+   "sha256": "f38199125116b9f886486bf85593e9d005288aae760972f00932bf7da9a6b3f1",
+   "size": 19528
   },
   {
-   "path": "os/b4/b4248cc4d9c40fc6d05067039181da1eca496fd6",
+   "path": "os/11/11f9213c31dde7a20e817a50ee7a598fb72bc393",
    "dest": "/system/apps/hello.elf",
-   "sha256": "b4248cc4d9c40fc6d05067039181da1eca496fd624b040a0d14e121d1b92f4eb",
-   "size": 10264
+   "sha256": "11f9213c31dde7a20e817a50ee7a598fb72bc3932f4e71660b6ed08c6b27ba6d",
+   "size": 10296
   },
   {
    "path": "os/04/0467dd7db100a504da7265aafcf3b973c66f3875",
@@ -78,94 +78,94 @@
    "size": 118132
   },
   {
-   "path": "os/43/4308c89c7bdc73f0ff3b98361fbab5f11aeb758b",
+   "path": "os/50/50f536ebef5c5948567f77e02726d9c1b4bd9b55",
    "dest": "/system/apps/init.elf",
-   "sha256": "4308c89c7bdc73f0ff3b98361fbab5f11aeb758b99b57972d09a874ee5f85009",
-   "size": 13920
+   "sha256": "50f536ebef5c5948567f77e02726d9c1b4bd9b5560bd43d6fc4194bc8a2f9fe8",
+   "size": 13952
   },
   {
-   "path": "os/f4/f4200776ff21e4a6f1182a1794473130e1e3c168",
+   "path": "os/c9/c9d5ad5821caecc3651ed7ee8ab1e0fd0bea079a",
    "dest": "/system/apps/netsurf.elf",
-   "sha256": "f4200776ff21e4a6f1182a1794473130e1e3c16879b2b42ea8e6a72fb70bd448",
-   "size": 4151736
+   "sha256": "c9d5ad5821caecc3651ed7ee8ab1e0fd0bea079a82d7063deb6083c21a640935",
+   "size": 4153976
   },
   {
-   "path": "os/7b/7bcf4b19e0bf986b3971f97356239998fdafaee8",
+   "path": "os/6e/6e31c760bc0683cbdbc69ce6e2f27dba10093161",
    "dest": "/system/apps/nettest.elf",
-   "sha256": "7bcf4b19e0bf986b3971f97356239998fdafaee8e338fae6ad9173680ef5bb41",
-   "size": 18800
+   "sha256": "6e31c760bc0683cbdbc69ce6e2f27dba10093161a613ad540eda5bda198fbae5",
+   "size": 18832
   },
   {
-   "path": "os/5f/5f5e5e9c9d19276c9732dc58d3a115b399cfa55b",
+   "path": "os/96/9687f3cc9bf4d9bbffcb04d8b6aecd69693c80a9",
    "dest": "/system/apps/sdlin.elf",
-   "sha256": "5f5e5e9c9d19276c9732dc58d3a115b399cfa55b8c31fb384cc553b352f91f96",
-   "size": 13176
+   "sha256": "9687f3cc9bf4d9bbffcb04d8b6aecd69693c80a93a4df0886e61ed39ab084bb5",
+   "size": 13208
   },
   {
-   "path": "os/a6/a6ebc4da6c1de53af64d895c55c3042f307230c1",
+   "path": "os/bf/bf4fcba0cec1f92e74e7d183e053f09aaf323896",
    "dest": "/system/apps/sdltest.elf",
-   "sha256": "a6ebc4da6c1de53af64d895c55c3042f307230c19f6ff0e9befb620f7ecd2532",
-   "size": 13920
+   "sha256": "bf4fcba0cec1f92e74e7d183e053f09aaf32389633d194619669ca9f8a03bb13",
+   "size": 13952
   },
   {
-   "path": "os/3f/3fbd80afa8c0c8abd40ef28f512ac5b826e501b0",
+   "path": "os/28/28827ce26de08500bd6ff549d7018ff9a13c646f",
    "dest": "/system/apps/shell.elf",
-   "sha256": "3fbd80afa8c0c8abd40ef28f512ac5b826e501b063a4c27aeb20a2d25c8c52c1",
-   "size": 21072
+   "sha256": "28827ce26de08500bd6ff549d7018ff9a13c646f759b3752523dd9d1fc102b18",
+   "size": 21104
   },
   {
-   "path": "os/51/516005622731cc6d138154121b8a33547c3d1db6",
+   "path": "os/83/837d60755ef36602e031927001cca121292a90c1",
    "dest": "/system/apps/sndsdl.elf",
-   "sha256": "516005622731cc6d138154121b8a33547c3d1db625f9509be3b84c8394b4dda4",
-   "size": 12592
+   "sha256": "837d60755ef36602e031927001cca121292a90c1d8900d49324f9ccf24158b17",
+   "size": 12624
   },
   {
-   "path": "os/66/665e737697502fffdfbb2ee454d57807404c4223",
+   "path": "os/1a/1a3b8e40ac52959b3371ba122899d52e0836f401",
    "dest": "/system/apps/sndtest.elf",
-   "sha256": "665e737697502fffdfbb2ee454d57807404c42233b5c30bce26157b170b06854",
-   "size": 9744
+   "sha256": "1a3b8e40ac52959b3371ba122899d52e0836f40110db08d08ca6241c633a413f",
+   "size": 9776
   },
   {
-   "path": "os/f3/f342902ea10f867336fc993780a5f57dd9e3045c",
+   "path": "os/ec/ecb80382b04629e6ca09533c08a27c5036cbd13f",
    "dest": "/system/apps/spm.elf",
-   "sha256": "f342902ea10f867336fc993780a5f57dd9e3045c638453f5ffc5406afe16c716",
-   "size": 585720
+   "sha256": "ecb80382b04629e6ca09533c08a27c5036cbd13f597aff4093ce18be96aa7fc6",
+   "size": 585680
   },
   {
-   "path": "os/4e/4e45663b4b36d90aa5288f529122a61ffc094f79",
+   "path": "os/6b/6bcc1bee3bb778d95ed74e4a1fa161376609f67e",
    "dest": "/system/apps/swirlrun.elf",
-   "sha256": "4e45663b4b36d90aa5288f529122a61ffc094f79739daa0f77eb2d16de0cf6ad",
-   "size": 1230728
+   "sha256": "6bcc1bee3bb778d95ed74e4a1fa161376609f67e0752a8ef5fb7820ebfa30c74",
+   "size": 1196640
   },
   {
-   "path": "os/a4/a407d3251db77dc2a7521b67d87c3e1af747b985",
+   "path": "os/fe/fe94e7c8b10e052619a2ed0541b18b437f01bdcf",
    "dest": "/system/apps/swirlrunbig.elf",
-   "sha256": "a407d3251db77dc2a7521b67d87c3e1af747b985a346dcc58ec0e6bdeb7a0016",
-   "size": 1230728
+   "sha256": "fe94e7c8b10e052619a2ed0541b18b437f01bdcffd4d1af04d753a86436ae93f",
+   "size": 1196640
   },
   {
-   "path": "os/c5/c5eb7d6d3f80f807443c3bb2ca0d125e34c9ca23",
+   "path": "os/30/301faada12b2865b87661cc31652b19859acc731",
    "dest": "/system/apps/swirlrunbig2.elf",
-   "sha256": "c5eb7d6d3f80f807443c3bb2ca0d125e34c9ca23602aacdaab89b7556c9b3198",
-   "size": 1230728
+   "sha256": "301faada12b2865b87661cc31652b19859acc73167433bd53fc9a1fd77a75725",
+   "size": 1196640
   },
   {
-   "path": "os/04/04848d9462e28394427e378d3c92337843097dca",
+   "path": "os/b2/b274c4efa1b541b6d83258b7f2bb563093c6e71a",
    "dest": "/system/apps/taskman.elf",
-   "sha256": "04848d9462e28394427e378d3c92337843097dcae4aa2e4221965aaf3c802a42",
-   "size": 12040
+   "sha256": "b274c4efa1b541b6d83258b7f2bb563093c6e71a0b3c1a3e4725882a9af2b42c",
+   "size": 12072
   },
   {
-   "path": "os/e2/e239c49d2bb10f0f0a3f31258272d47685e9042f",
+   "path": "os/05/053da59a2c97925821f6faa15fdba4d807fc2ce6",
    "dest": "/system/apps/tcpdns.elf",
-   "sha256": "e239c49d2bb10f0f0a3f31258272d47685e9042fef588e66d526d983465b72e7",
-   "size": 13272
+   "sha256": "053da59a2c97925821f6faa15fdba4d807fc2ce6506820bff8d04b343083335e",
+   "size": 13304
   },
   {
-   "path": "os/af/af3458315e1fa7457b787477b0f7292702fbabfe",
+   "path": "os/25/25b8fdabcbd402508a872fe3d66535c5fa37b2c0",
    "dest": "/system/apps/terminal.elf",
-   "sha256": "af3458315e1fa7457b787477b0f7292702fbabfe10c94b9e0f13f6f1c851298b",
-   "size": 19648
+   "sha256": "25b8fdabcbd402508a872fe3d66535c5fa37b2c0d8fcc6fff20a9251bb77c5e7",
+   "size": 19680
   },
   {
    "path": "os/a0/a069065ecfa6fe1dbbbc16f0755850267055914f",
@@ -174,166 +174,142 @@
    "size": 11744
   },
   {
-   "path": "os/4e/4e45663b4b36d90aa5288f529122a61ffc094f79",
+   "path": "os/6b/6bcc1bee3bb778d95ed74e4a1fa161376609f67e",
    "dest": "/system/apps/winrun.elf",
-   "sha256": "4e45663b4b36d90aa5288f529122a61ffc094f79739daa0f77eb2d16de0cf6ad",
-   "size": 1230728
+   "sha256": "6bcc1bee3bb778d95ed74e4a1fa161376609f67e0752a8ef5fb7820ebfa30c74",
+   "size": 1196640
   },
   {
-   "path": "os/b3/b3bf3551cce40f60dd6fc83fa0a34a00f04666b4",
+   "path": "os/b0/b097c05e628e86a96cae937f6bf52b988ded4454",
    "dest": "/system/apps/gui/gabout.elf",
-   "sha256": "b3bf3551cce40f60dd6fc83fa0a34a00f04666b4f9b868dea97018a330866beb",
-   "size": 538864
+   "sha256": "b097c05e628e86a96cae937f6bf52b988ded4454785e093948c830bda0b998ff",
+   "size": 538896
   },
   {
-   "path": "os/ab/abb8e812123f31542505187ebad3e531b48343ff",
+   "path": "os/32/329ad0bba98eed3fc120fc3a88a36447be4602bd",
    "dest": "/system/apps/gui/garchive.elf",
-   "sha256": "abb8e812123f31542505187ebad3e531b48343ff328485fbae63753f0c39da6e",
-   "size": 480016
+   "sha256": "329ad0bba98eed3fc120fc3a88a36447be4602bd0388fbb88ed2ff11beb7d389",
+   "size": 475568
   },
   {
-   "path": "os/dd/dd0adbc6254b1088b2023559775d90b1d9aa2c14",
+   "path": "os/44/44034cca8b4d338972f79842115c01d6cccb074d",
    "dest": "/system/apps/gui/gcalc.elf",
-   "sha256": "dd0adbc6254b1088b2023559775d90b1d9aa2c142de4e6ce94a2d12e77c3d56c",
-   "size": 70992
+   "sha256": "44034cca8b4d338972f79842115c01d6cccb074d3e7e543ca0f5b594a6ee90c3",
+   "size": 66816
   },
   {
-   "path": "os/97/979b577af03c822420dc3c08f97c2bf541c7e1fd",
+   "path": "os/a9/a913eb9f653731aa9d5a2ad89221f4924d26b6a5",
    "dest": "/system/apps/gui/gdrvman.elf",
-   "sha256": "979b577af03c822420dc3c08f97c2bf541c7e1fd5e0697aa98958823e89dd507",
-   "size": 593864
+   "sha256": "a913eb9f653731aa9d5a2ad89221f4924d26b6a51fccb5ac1050f946fd3b557e",
+   "size": 593792
   },
   {
-   "path": "os/e0/e07f50fd2d29d57b1c0a27b872ca03f6d0fe0f3f",
+   "path": "os/a7/a7fac76d2807c2e7e4728df6d45e44d8c5b8cdc5",
    "dest": "/system/apps/gui/gdrvprop.elf",
-   "sha256": "e07f50fd2d29d57b1c0a27b872ca03f6d0fe0f3fc632d68965e4fbc64eca9938",
-   "size": 583968
+   "sha256": "a7fac76d2807c2e7e4728df6d45e44d8c5b8cdc575476b27821408e58a54b5e6",
+   "size": 579328
   },
   {
-   "path": "os/60/60a7053c2c96d19d9fabb4bd34d290bf58146561",
+   "path": "os/44/44f4d317fe1b916394076cdf2e394143a40ee2c0",
    "dest": "/system/apps/gui/geditor.elf",
-   "sha256": "60a7053c2c96d19d9fabb4bd34d290bf581465619e6a1554bbee0841dbda1633",
-   "size": 598320
+   "sha256": "44f4d317fe1b916394076cdf2e394143a40ee2c0d2bdfeaea03b7ac155fb6c28",
+   "size": 598104
   },
   {
-   "path": "os/9e/9eb5d3ce71b2b1785119a4b34969317956981c45",
-   "dest": "/system/apps/gui/gfilepick.elf",
-   "sha256": "9eb5d3ce71b2b1785119a4b34969317956981c45f2607bc7ee0499358ecbde62",
-   "size": 191136
-  },
-  {
-   "path": "os/e3/e39f3b5f56bcefa8eb66bec88abbb180a96437e4",
+   "path": "os/c2/c2a29d1dcee33e85592b4a2236c961b6d42257be",
    "dest": "/system/apps/gui/gfiles.elf",
-   "sha256": "e39f3b5f56bcefa8eb66bec88abbb180a96437e43798d73eb463905836da6325",
-   "size": 975960
+   "sha256": "c2a29d1dcee33e85592b4a2236c961b6d42257be7fba20cbd016301b6da453f6",
+   "size": 971696
   },
   {
-   "path": "os/f5/f549b30cfb7978854a22c113980b40d50401d993",
+   "path": "os/c5/c5b2a7840f98222f695e57c01fe9e9f0036d2aba",
    "dest": "/system/apps/gui/ggl3d.elf",
-   "sha256": "f549b30cfb7978854a22c113980b40d50401d9935601ecf21725249e7ea146b2",
-   "size": 94464
+   "sha256": "c5b2a7840f98222f695e57c01fe9e9f0036d2aba75932f52cfd427a648f069d7",
+   "size": 94432
   },
   {
-   "path": "os/87/87b440a992b734c81ee307c9c370927dab5fb21c",
+   "path": "os/3b/3be80e43ce64b5611c1009f15d6edb85486e18f3",
    "dest": "/system/apps/gui/gimgview.elf",
-   "sha256": "87b440a992b734c81ee307c9c370927dab5fb21c797e81ca0c36a90313f0bb37",
-   "size": 402128
+   "sha256": "3be80e43ce64b5611c1009f15d6edb85486e18f3d777c619ef48d18fa4843162",
+   "size": 402048
   },
   {
-   "path": "os/90/9015502c51c6e03850ccae0da03bb9e0df9f28a8",
+   "path": "os/e5/e5335937474af8e13e87b2437f9b942b73c069d4",
    "dest": "/system/apps/gui/gmixer.elf",
-   "sha256": "9015502c51c6e03850ccae0da03bb9e0df9f28a85e3500287a1c54bb48082c46",
-   "size": 204224
+   "sha256": "e5335937474af8e13e87b2437f9b942b73c069d453d628e952b6d204719fe589",
+   "size": 204152
   },
   {
-   "path": "os/cc/ccdf4d071d4218e2b490c96bd48c4e8d4b7b4156",
+   "path": "os/5b/5b2d61f287e65dc69195e9173d32fda9a9c12747",
    "dest": "/system/apps/gui/gopenwith.elf",
-   "sha256": "ccdf4d071d4218e2b490c96bd48c4e8d4b7b4156b8a1c671eac0c4e310009bae",
-   "size": 453344
+   "sha256": "5b2d61f287e65dc69195e9173d32fda9a9c12747232c45ef93c2001eeecf31dd",
+   "size": 448936
   },
   {
-   "path": "os/1e/1e3a1f74e6571798b377ad2d58df47627a5fd8c0",
+   "path": "os/67/678fc8d5a28052e2d2c7e68e2aebf14a9954c374",
    "dest": "/system/apps/gui/gresconfirm.elf",
-   "sha256": "1e3a1f74e6571798b377ad2d58df47627a5fd8c03ff06752c918dad742f40d19",
-   "size": 195512
+   "sha256": "678fc8d5a28052e2d2c7e68e2aebf14a9954c374fb8def0fe2756c0988f79928",
+   "size": 195296
   },
   {
-   "path": "os/c9/c9a426c392f8bf7f6c7ba171761eba258a7c7b55",
-   "dest": "/system/apps/gui/gsetlock.elf",
-   "sha256": "c9a426c392f8bf7f6c7ba171761eba258a7c7b5577deaf064f167bc5acbe4cb4",
-   "size": 212576
-  },
-  {
-   "path": "os/d1/d1384c51d40ebeb1230beb76a831d0c86f2d2076",
+   "path": "os/99/992e9f70cbc8eb29e04f0522517078338aeab3ab",
    "dest": "/system/apps/gui/gsettings.elf",
-   "sha256": "d1384c51d40ebeb1230beb76a831d0c86f2d207642899dc1b98c2958423eb64e",
-   "size": 1036904
+   "sha256": "992e9f70cbc8eb29e04f0522517078338aeab3abe2821b967dab5985daac437a",
+   "size": 1032728
   },
   {
-   "path": "os/1a/1aa210d690a5c940a28de7c72ac3bf7df6e2cd5b",
+   "path": "os/63/63378a4d77c61a05622605d25764e09d3238569a",
    "dest": "/system/apps/gui/gsetup.elf",
-   "sha256": "1aa210d690a5c940a28de7c72ac3bf7df6e2cd5bcef3d01c5f421d87c7256d93",
-   "size": 626208
+   "sha256": "63378a4d77c61a05622605d25764e09d3238569afd71e879e7bcdea809eeb070",
+   "size": 626136
   },
   {
-   "path": "os/fe/fe7aa0a484b1192a1688a7e91901d32bb1ea4fa9",
-   "dest": "/system/apps/gui/gshortcuts.elf",
-   "sha256": "fe7aa0a484b1192a1688a7e91901d32bb1ea4fa97dc4abfbabc7137bebbdfb4b",
-   "size": 221688
-  },
-  {
-   "path": "os/ff/ffa5c23a9ffae61306e3a2cbcd4076a3906ea344",
+   "path": "os/b0/b055da06d2472e6487d2874f303215687a9c3e8b",
    "dest": "/system/apps/gui/gstore.elf",
-   "sha256": "ffa5c23a9ffae61306e3a2cbcd4076a3906ea3449c1d45ee00bba0865f518445",
-   "size": 444872
+   "sha256": "b055da06d2472e6487d2874f303215687a9c3e8bfb5051c86ee028a3d3531994",
+   "size": 212696
   },
   {
-   "path": "os/e0/e019dceaf68bf82d85acabaf3cdf60e724d9c3a7",
+   "path": "os/03/03220326083d4b29e9683937849835012c82a5c8",
    "dest": "/system/apps/gui/gtaskman.elf",
-   "sha256": "e019dceaf68bf82d85acabaf3cdf60e724d9c3a7da5c4a70bb5ba4cf797ef3bf",
-   "size": 213720
+   "sha256": "03220326083d4b29e9683937849835012c82a5c8769734d3f9e5e660971d6a96",
+   "size": 576400
   },
   {
-   "path": "os/c7/c7cfb31337a639d5251f9cbe03bf013195c74abf",
+   "path": "os/86/868a2b91b9e9901aac7f0cbbd8273d7ad961c82d",
    "dest": "/system/apps/gui/gtbtool.elf",
-   "sha256": "c7cfb31337a639d5251f9cbe03bf013195c74abf054389cc61cd90dc18ef42bf",
-   "size": 79976
+   "sha256": "868a2b91b9e9901aac7f0cbbd8273d7ad961c82d54bb237fe38c542f4d8c0304",
+   "size": 75800
   },
   {
-   "path": "os/bc/bc14201af0d6240a8e42a0cadd0e1ae01f0acad8",
+   "path": "os/0d/0df686fb6dc1c5a2db330ba72395547b7ecda6c3",
    "dest": "/system/apps/gui/gterm.elf",
-   "sha256": "bc14201af0d6240a8e42a0cadd0e1ae01f0acad82f6caa052a9f82e89a79304f",
-   "size": 687112
+   "sha256": "0df686fb6dc1c5a2db330ba72395547b7ecda6c3fd631d32ac1f54059e59ee45",
+   "size": 687256
   },
   {
-   "path": "os/e5/e524534caf2b075089646994ad55c53e31478292",
-   "dest": "/system/apps/gui/gvideo-lite.elf",
-   "sha256": "e524534caf2b075089646994ad55c53e3147829266e53ea8853fd5d454eec5b5",
-   "size": 291512
-  },
-  {
-   "path": "os/c3/c328d29e3276179a59312265745df6f1532f0ece",
+   "path": "os/44/448f05c3d629c4bea81ef35e0a22f5c358aeed1d",
    "dest": "/system/apps/gui/gvideo.elf",
-   "sha256": "c328d29e3276179a59312265745df6f1532f0ece3c52028ac318a5c4b1245d93",
-   "size": 4982616
+   "sha256": "448f05c3d629c4bea81ef35e0a22f5c358aeed1dc0f998e855458ef4ddc9417f",
+   "size": 287240
   },
   {
-   "path": "os/2f/2f046108a9639c0fc0e3a53b998f3def07976c96",
+   "path": "os/e1/e1b9bf45a12d566c3df6fd7969c6b2758800eb3d",
    "dest": "/system/apps/gui/gwadinst.elf",
-   "sha256": "2f046108a9639c0fc0e3a53b998f3def07976c96675d8507ce3f57bf31c47e17",
-   "size": 594296
+   "sha256": "e1b9bf45a12d566c3df6fd7969c6b2758800eb3d7ee4c0bd9d2c4d76f5eebca3",
+   "size": 594216
   },
   {
-   "path": "os/02/021dd8511970a07d715cf451de3def91e12f6c95",
+   "path": "os/75/75910675ff9a9148363ce8a3d0f4298a8776c4ed",
    "dest": "/system/apps/gui/gxview.elf",
-   "sha256": "021dd8511970a07d715cf451de3def91e12f6c95b881586e1a2facaf2e4cb5b4",
-   "size": 67232
+   "sha256": "75910675ff9a9148363ce8a3d0f4298a8776c4ed0b120a2c6fa6567f8ff23b36",
+   "size": 57984
   },
   {
-   "path": "os/a3/a3df3692101bed05ddf1c80d5d75da7bb734202f",
+   "path": "os/62/621dc47393b6baf4e1137c318ab1e8fdddba6b38",
    "dest": "/system/apps/gui/paint.elf",
-   "sha256": "a3df3692101bed05ddf1c80d5d75da7bb734202f661e09d6f1524b77ba1963f7",
-   "size": 476760
+   "sha256": "621dc47393b6baf4e1137c318ab1e8fdddba6b38b68c6a9d3c96255b47ed2a17",
+   "size": 472352
   },
   {
    "path": "os/c1/c136bbf956dedffac4be26f0eae4ac3fb33d54c5",
@@ -394,6 +370,12 @@
    "dest": "/system/apps/icons/gl3d.png",
    "sha256": "a6da519ead15f6a2c469e55b2581f93165be6f37bc4c9b1b825a7d89346e1a63",
    "size": 6568
+  },
+  {
+   "path": "os/2d/2d628c474fd4591c0d6a70942a9af8136d3fa56d",
+   "dest": "/system/apps/icons/gmixer.png",
+   "sha256": "2d628c474fd4591c0d6a70942a9af8136d3fa56dd0f492e97e81d81732e2d181",
+   "size": 509
   },
   {
    "path": "os/63/63ccff53009b432586e143b0371b371f72324c75",
@@ -462,15 +444,9 @@
    "size": 6575
   },
   {
-   "path": "os/a5/a5644c59f3402b67c53b0679537a5aff7e452d58",
-   "dest": "/system/apps/icons/store/discord.png",
-   "sha256": "a5644c59f3402b67c53b0679537a5aff7e452d58b8c72b424d1c7d8138666653",
-   "size": 15177
-  },
-  {
-   "path": "os/a9/a9c8b23d5e6530d4c2e83e7a95337c6ce2a8706e",
+   "path": "os/d2/d2750028abd9070e00dd281c21cb38cbe0a4c185",
    "dest": "/system/apps/registry/about.app",
-   "sha256": "a9c8b23d5e6530d4c2e83e7a95337c6ce2a8706e6a051fe2633caa03bec59d4c",
+   "sha256": "d2750028abd9070e00dd281c21cb38cbe0a4c185993ae37f32375b633c1f9b8b",
    "size": 85
   },
   {
@@ -546,10 +522,10 @@
    "size": 133
   },
   {
-   "path": "os/81/8104cf6d9e1b20671b2b3b7122d2e388cd496227",
+   "path": "os/20/2085368464c6488f0017dc7a7308a13dcc626e0c",
    "dest": "/system/apps/registry/taskmgr.app",
-   "sha256": "8104cf6d9e1b20671b2b3b7122d2e388cd496227130b7f9d4dba0407737ef7dc",
-   "size": 107
+   "sha256": "2085368464c6488f0017dc7a7308a13dcc626e0c576ebc75d22919ea965b0f1c",
+   "size": 105
   },
   {
    "path": "os/e9/e91ab7d453845e65a17a9cbc0001f56d31393d7d",
@@ -582,10 +558,10 @@
    "size": 100
   },
   {
-   "path": "os/78/78d7f7b2b2e723048ff65d32d178896338ebfaa2",
+   "path": "os/81/81c8c432adcdf71e22535be13394c6637d7c848c",
    "dest": "/system/boot/swirlcore.boot.elf",
-   "sha256": "78d7f7b2b2e723048ff65d32d178896338ebfaa2b2770ea5676ba14d69d45eb8",
-   "size": 1019344
+   "sha256": "81c8c432adcdf71e22535be13394c6637d7c848cafe51b1992d3808428128254",
+   "size": 983960
   },
   {
    "path": "os/82/82a140def807217c92dc9172603066a878a66439",
@@ -595,30 +571,30 @@
    "keep": 1
   },
   {
-   "path": "os/95/95936991a002811a00b4f4212d88ad361d28019a",
+   "path": "os/28/285e98ea7db89c6d00d55196fbf18098c5074675",
    "dest": "/system/config/autostart.swirl",
-   "sha256": "95936991a002811a00b4f4212d88ad361d28019aa8ca4a39fbe1087d17cc29cc",
+   "sha256": "285e98ea7db89c6d00d55196fbf18098c5074675299ad1e0fe25894c84bbcffd",
    "size": 234,
    "keep": 1
   },
   {
-   "path": "os/cb/cbf338a94f26a44b3f7a26d523182216ddca6383",
+   "path": "os/0c/0cb49b291aca85c7890fb245b3e123ff96b18eb1",
    "dest": "/system/config/shell.conf",
-   "sha256": "cbf338a94f26a44b3f7a26d523182216ddca638352ed05b16c12cdece366c364",
+   "sha256": "0cb49b291aca85c7890fb245b3e123ff96b18eb1b68d2211156987621fc690a9",
    "size": 279,
    "keep": 1
   },
   {
-   "path": "os/f3/f3ed4e498d073effb6d0d643282279069c57b47d",
+   "path": "os/d0/d0d63db15158d37758cd9c1d8876fa446fe03b5b",
    "dest": "/system/config/swirl.conf",
-   "sha256": "f3ed4e498d073effb6d0d643282279069c57b47d848214d9171425ac9806d18c",
+   "sha256": "d0d63db15158d37758cd9c1d8876fa446fe03b5b830b75e964eda8b13072a9a4",
    "size": 3460,
    "keep": 1
   },
   {
-   "path": "os/ec/ece1fa4a01857ea2b84787427b5e5136ac433c63",
+   "path": "os/4f/4f65ccd046d0a6961411e9685235d03f2df6d16f",
    "dest": "/system/config/theme.json",
-   "sha256": "ece1fa4a01857ea2b84787427b5e5136ac433c63fc797b6a35bdab905e3d6130",
+   "sha256": "4f65ccd046d0a6961411e9685235d03f2df6d16fe369622cda78aaf78a782949",
    "size": 1048,
    "keep": 1
   },
@@ -665,63 +641,63 @@
    "keep": 1
   },
   {
-   "path": "os/55/55931b3e65b03fb6b45c51fd1d93ed4ed40333e7",
+   "path": "os/87/873848686ddf093fcee1d82192a6e62e187eba34",
    "dest": "/system/debug/README.txt",
-   "sha256": "55931b3e65b03fb6b45c51fd1d93ed4ed40333e74298007a7d60d38e4b82136b",
+   "sha256": "873848686ddf093fcee1d82192a6e62e187eba349046f7ede0bc6fe8c8b53caa",
    "size": 125
   },
   {
-   "path": "os/64/64a069e9d501f8f5f0550cd79a102abfe5da99c6",
+   "path": "os/39/39e144110e420bdeb706779fd2f47e043b631e20",
    "dest": "/system/doc/gamelib.txt",
-   "sha256": "64a069e9d501f8f5f0550cd79a102abfe5da99c6a97d22480b318bafc456d864",
+   "sha256": "39e144110e420bdeb706779fd2f47e043b631e20bfac2e71bc0b8140010c4944",
    "size": 2303
   },
   {
-   "path": "os/22/227da74d143bf4ef74bf86bfbe86fe8b00bfa3e9",
+   "path": "os/48/482e35b9ac5369845097f071bbc38c07a284e397",
    "dest": "/system/doc/libsdl2.txt",
-   "sha256": "227da74d143bf4ef74bf86bfbe86fe8b00bfa3e9de8aee4d29ecd35c6caaabcc",
+   "sha256": "482e35b9ac5369845097f071bbc38c07a284e3979cdade6e7e223e9fc8d2e5f3",
    "size": 6339
   },
   {
-   "path": "os/d3/d341e2ce2540f23d7356d35ad62bf45b612a1f6b",
+   "path": "os/65/65f4558ac85f4055e29a115cb05f9d60f21c11e2",
    "dest": "/system/doc/philosophy.txt",
-   "sha256": "d341e2ce2540f23d7356d35ad62bf45b612a1f6bd122c350b8702a38e1f98766",
+   "sha256": "65f4558ac85f4055e29a115cb05f9d60f21c11e2cf00557eacf11270f1b3fc18",
    "size": 2155
   },
   {
-   "path": "os/13/13c06f64ec96218c3bab69f2afed8fe05fd8afc9",
+   "path": "os/a5/a5cff456cb1fb589fec24f1b9cb7b7cdcebbc145",
    "dest": "/system/doc/spm.txt",
-   "sha256": "13c06f64ec96218c3bab69f2afed8fe05fd8afc9d93e402f836c24d73e04bd4e",
-   "size": 4445
+   "sha256": "a5cff456cb1fb589fec24f1b9cb7b7cdcebbc145037c890eb03c71d46c2bc48c",
+   "size": 4446
   },
   {
-   "path": "os/9f/9f8ef16e269da68f842e4d94c38695ce04e749e7",
+   "path": "os/4d/4dd162faa2290e002ba1186137aa1fc9f9fbacf5",
    "dest": "/system/doc/swirlfs-spec.txt",
-   "sha256": "9f8ef16e269da68f842e4d94c38695ce04e749e7d12636f9fa4b7a8d63055aec",
+   "sha256": "4dd162faa2290e002ba1186137aa1fc9f9fbacf5bdb48d06f82364c024e538bd",
    "size": 2153
   },
   {
-   "path": "os/22/22af9b894389a5d4bf970fb1917f1f97ee2da53a",
+   "path": "os/72/72e902affa5d91f87eff2b3de2978623bbe738d0",
    "dest": "/system/doc/swirlrun.txt",
-   "sha256": "22af9b894389a5d4bf970fb1917f1f97ee2da53aeab766c24bbae47b7ed841ed",
+   "sha256": "72e902affa5d91f87eff2b3de2978623bbe738d0b8a35a55a9a4646ffe0e6fc5",
    "size": 5781
   },
   {
-   "path": "os/e4/e474628fe4cf20ab38632d638cba66f9b8655601",
+   "path": "os/65/65b8020079a143f99b703c9a26a3fce7025366b8",
    "dest": "/system/doc/swirlymp.txt",
-   "sha256": "e474628fe4cf20ab38632d638cba66f9b865560164cf5bde8fad13226ef83bac",
+   "sha256": "65b8020079a143f99b703c9a26a3fce7025366b8c2587f441b0772c6286fef48",
    "size": 1348
   },
   {
-   "path": "os/2f/2f741494aa70ad0a4b4b40fe8565ff9281138830",
+   "path": "os/97/97d7b570af99cae8369c740cc8cca3675788d470",
    "dest": "/system/doc/syscall-abi.txt",
-   "sha256": "2f741494aa70ad0a4b4b40fe8565ff9281138830c24e9f06a1b5b3666ec4934a",
+   "sha256": "97d7b570af99cae8369c740cc8cca3675788d47079d2eec0ddfba8b4494ad1c5",
    "size": 3183
   },
   {
-   "path": "os/af/affc6319ee604e97c7b4f458535018b26e9bd25f",
+   "path": "os/9d/9d2ab58a5283545854d1e7d6a9f9ffd9a1cfb526",
    "dest": "/system/doc/theme.txt",
-   "sha256": "affc6319ee604e97c7b4f458535018b26e9bd25f6014ce2c6dba8dee2f880add",
+   "sha256": "9d2ab58a5283545854d1e7d6a9f9ffd9a1cfb5269538fcc2d384430407ca40d4",
    "size": 7437
   },
   {
@@ -839,9 +815,9 @@
    "size": 511
   },
   {
-   "path": "os/d6/d60487be62d0cbffede3022b2854b54db3a8b9c7",
+   "path": "os/36/3680b5b5fe468253d2e35eb4c2a68310b2b6b42d",
    "dest": "/system/gterm/commands.json",
-   "sha256": "d60487be62d0cbffede3022b2854b54db3a8b9c7a0a993f86f3e0b6fac8bacca",
+   "sha256": "3680b5b5fe468253d2e35eb4c2a68310b2b6b42d42459cca51c14b4fa22fe3a1",
    "size": 10025
   },
   {
@@ -917,9 +893,9 @@
    "size": 761
   },
   {
-   "path": "os/cb/cb5a6734c97013f54cf359cf1b83c9b829548605",
+   "path": "os/0e/0e6e51f7f4282f7a30d302d2e5e0df8df0bd1e6c",
    "dest": "/system/gterm/guide.md",
-   "sha256": "cb5a6734c97013f54cf359cf1b83c9b829548605f55938600aed3abb04787eb1",
+   "sha256": "0e6e51f7f4282f7a30d302d2e5e0df8df0bd1e6c56a999de567c72100ddbcf90",
    "size": 14589
   },
   {
@@ -1103,9 +1079,9 @@
    "size": 124
   },
   {
-   "path": "os/c0/c088e117f99f4e3e665e0c1799e5c1f1e080702d",
+   "path": "os/5f/5fa6e2f26725dc98a88b3014a9bd3351d442693e",
    "dest": "/system/gterm/uname.json",
-   "sha256": "c088e117f99f4e3e665e0c1799e5c1f1e080702d7a51e0cf53a0cec8b1d1d8ce",
+   "sha256": "5fa6e2f26725dc98a88b3014a9bd3351d442693e546193a2eacb1df80062151f",
    "size": 342
   },
   {
@@ -1157,22 +1133,22 @@
    "size": 3196
   },
   {
-   "path": "os/0b/0b39388c08183a5dbf109cf0989aa19d6a15d062",
+   "path": "os/77/77da2458cd1d803141dbf4df54ce75654dab5f17",
    "dest": "/system/lib/README.txt",
-   "sha256": "0b39388c08183a5dbf109cf0989aa19d6a15d062979b3c3a5063650efaafb704",
+   "sha256": "77da2458cd1d803141dbf4df54ce75654dab5f17422cbb4041effb09e2626587",
    "size": 599
   },
   {
-   "path": "os/20/20d58f5af3b2bbd7f14d7ee6ceb6c8af55d239ed",
+   "path": "os/e5/e5938cb18d83b6c17adf674744f0f00b1e4b331d",
    "dest": "/system/lib/libsdl2.swo",
-   "sha256": "20d58f5af3b2bbd7f14d7ee6ceb6c8af55d239edc8bcb43e49a272dd4bb57569",
-   "size": 195400
+   "sha256": "e5938cb18d83b6c17adf674744f0f00b1e4b331ddf3d63c9de6cb9d2844ad26a",
+   "size": 195376
   },
   {
-   "path": "os/cd/cde5ec50dfb3a5d67995c981f1a69a655f872869",
+   "path": "os/55/55129688132d6205e61dec5e0b2ab4e12553bed1",
    "dest": "/system/lib/libswirl.a",
-   "sha256": "cde5ec50dfb3a5d67995c981f1a69a655f872869bbef5bb05ab197bef7a1ad6d",
-   "size": 16964
+   "sha256": "55129688132d6205e61dec5e0b2ab4e12553bed14b978248ad5716666ad38608",
+   "size": 21768
   },
   {
    "path": "os/bf/bf38dae77fbc2cdc44998df1b187345918c61ad3",
@@ -1199,10 +1175,10 @@
    "size": 48752
   },
   {
-   "path": "os/97/979bbd1c1febbcbe6aa11bc593897e4bffbbf813",
+   "path": "os/a7/a77376366faeec194540dc3006b3f953497499e1",
    "dest": "/system/lx/swgl-server",
-   "sha256": "979bbd1c1febbcbe6aa11bc593897e4bffbbf8135738445efa71c80eda485f14",
-   "size": 40296
+   "sha256": "a77376366faeec194540dc3006b3f953497499e107d1e5b0e0b098b85c67586e",
+   "size": 35040
   },
   {
    "path": "os/74/745c85d08ecc551f15ac218c031901b8aa5a8891",
@@ -1613,9 +1589,9 @@
    "size": 814
   },
   {
-   "path": "os/77/77c1e73ecb4f98f1d72c97a78507cbff34884584",
+   "path": "os/8f/8f83b0f59225e3c5cd6d4deb35e88d5180c01ecb",
    "dest": "/system/share/motd.txt",
-   "sha256": "77c1e73ecb4f98f1d72c97a78507cbff34884584379cf0d6de25b7cc422a80e7",
+   "sha256": "8f83b0f59225e3c5cd6d4deb35e88d5180c01ecbcf0b7f8f50968df87fe2ef86",
    "size": 661
   },
   {
@@ -1649,9 +1625,9 @@
    "size": 16291
   },
   {
-   "path": "os/b1/b14e844ccdc7b46a7e2bf702db1b9c325999e5cd",
+   "path": "os/11/1150c24951ce3233dbe0fc1d1ea1643f7c81dee7",
    "dest": "/system/share/themes/default.json",
-   "sha256": "b14e844ccdc7b46a7e2bf702db1b9c325999e5cd209aabc75bcaced9f1f10e91",
+   "sha256": "1150c24951ce3233dbe0fc1d1ea1643f7c81dee76b51817394355e097c548d45",
    "size": 741
   },
   {
@@ -1703,9 +1679,9 @@
    "size": 737
   },
   {
-   "path": "os/fc/fc9b6dfd77e0b2a7f403cf5ffd1cd00b5820ee19",
+   "path": "os/66/661dd48027c22c97ae64f0c68e8c5d6d6c84bdb0",
    "dest": "/system/share/wadsetup/license.txt",
-   "sha256": "fc9b6dfd77e0b2a7f403cf5ffd1cd00b5820ee1959268de8103c99dae6b780b1",
+   "sha256": "661dd48027c22c97ae64f0c68e8c5d6d6c84bdb06a164100a620d4adec44fd23",
    "size": 2060
   },
   {
@@ -1737,42 +1713,6 @@
    "dest": "/system/share/wallpapers/tiles.jpg",
    "sha256": "f427f9a380329a2992370405c0e626020a18ff712098ce2bfd1fe65a0046a62e",
    "size": 39085
-  },
-  {
-   "path": "os/38/38e42e6e0a96d49a2ce5592cd0ba7c534aa04b56",
-   "dest": "/system/sounds/click.wav",
-   "sha256": "38e42e6e0a96d49a2ce5592cd0ba7c534aa04b5622a7ef1434c8c61a821f0dd8",
-   "size": 9644
-  },
-  {
-   "path": "os/ff/ff80ab85a0efb3d95f92dc75ba3ef358665d3f16",
-   "dest": "/system/sounds/close.wav",
-   "sha256": "ff80ab85a0efb3d95f92dc75ba3ef358665d3f168cf04f3a90f5dbf1501d47a4",
-   "size": 30764
-  },
-  {
-   "path": "os/ba/baf075fc1b5d26444ac0d932aeb151ccb0494a66",
-   "dest": "/system/sounds/done.wav",
-   "sha256": "baf075fc1b5d26444ac0d932aeb151ccb0494a66fab8bb233985e6b094a90c62",
-   "size": 153644
-  },
-  {
-   "path": "os/a2/a2ac7bced7413b7e2b80e0aca64439fcc6a6aadf",
-   "dest": "/system/sounds/error.wav",
-   "sha256": "a2ac7bced7413b7e2b80e0aca64439fcc6a6aadf4c80a0c9e8bc57dec024c245",
-   "size": 144044
-  },
-  {
-   "path": "os/24/240becc49902a2c5f05dc1093aeab7d859410b7c",
-   "dest": "/system/sounds/notify.wav",
-   "sha256": "240becc49902a2c5f05dc1093aeab7d859410b7c859d8f969f8f60a38c643ea4",
-   "size": 211244
-  },
-  {
-   "path": "os/7b/7b6f86c6bd05a55ff621b5d16fcf5b58039b1413",
-   "dest": "/system/sounds/open.wav",
-   "sha256": "7b6f86c6bd05a55ff621b5d16fcf5b58039b1413d7e13149bb54f042f16160a0",
-   "size": 31720
   }
  ]
 }
