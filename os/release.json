@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r180",
+ "version": "r181",
  "abi": 3,
  "date": "2026-12-30",
- "notes": "Many more file slots on your disk (no reformat). Back up important files first. Restart after installing.",
+ "notes": "Terminal now has a real TTY (nano, password prompts, Ctrl+C work) and apt support: install APT from the Store, then run apt update.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -294,10 +294,10 @@
    "size": 75800
   },
   {
-   "path": "os/08/088607a6c3b4f716a32aeca9127d070dff10120f",
+   "path": "os/40/404230fde6804a78f4e1699547c1a4e0e2da5c3a",
    "dest": "/system/apps/gui/gterm.elf",
-   "sha256": "088607a6c3b4f716a32aeca9127d070dff10120fb55f2e4cad9134e5048912c5",
-   "size": 687288
+   "sha256": "404230fde6804a78f4e1699547c1a4e0e2da5c3af6ba9023c082cf9443058fc8",
+   "size": 704360
   },
   {
    "path": "os/44/448f05c3d629c4bea81ef35e0a22f5c358aeed1d",
@@ -582,10 +582,10 @@
    "size": 100
   },
   {
-   "path": "os/eb/eb0ae0d01372dab471dc7d569c3ce85de754486d",
+   "path": "os/56/564395834551363b36a847850eec591a3ccadf20",
    "dest": "/system/boot/swirlcore.boot.elf",
-   "sha256": "eb0ae0d01372dab471dc7d569c3ce85de754486d811b5ec46c0d60069e12d984",
-   "size": 988592
+   "sha256": "564395834551363b36a847850eec591a3ccadf2033451b8fe146dffda1b6b7a7",
+   "size": 1002240
   },
   {
    "path": "os/82/82a140def807217c92dc9172603066a878a66439",

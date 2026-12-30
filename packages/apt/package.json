@@ -1,0 +1,79 @@
+{
+ "name": "apt",
+ "version": "2.7.14.1",
+ "description": "apt and dpkg in a small Ubuntu 24.04 system.",
+ "author": "Debian / Ubuntu",
+ "title": "APT",
+ "category": "Tools",
+ "tagline": "Install Ubuntu programs from the Terminal.",
+ "long": "A small Ubuntu system in /linux/ubuntu. In the Terminal: apt update, apt install NAME, ubuntu. Needs the latest RadixOS.",
+ "publisher": "Debian / Ubuntu",
+ "license": "GPL-2.0-or-later",
+ "color": "E95420",
+ "glyph": "tool",
+ "logo": "logo.png",
+ "files": [
+  {
+   "src": "f/bin",
+   "dest": "/linux/ubuntu/bin"
+  },
+  {
+   "src": "f/lib",
+   "dest": "/linux/ubuntu/lib"
+  },
+  {
+   "src": "f/lib64",
+   "dest": "/linux/ubuntu/lib64"
+  },
+  {
+   "src": "f/usr/lib64/ld-linux-x86-64.so.2",
+   "dest": "/linux/ubuntu/usr/lib64/ld-linux-x86-64.so.2"
+  },
+  {
+   "src": "f/usr/lib/x86_64-linux-gnu/libacl.so.1",
+   "dest": "/linux/ubuntu/usr/lib/x86_64-linux-gnu/libacl.so.1"
+  },
+  {
+   "src": "f/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0",
+   "dest": "/linux/ubuntu/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0"
+  },
+  {
+   "src": "f/usr/bin/tar",
+   "dest": "/linux/ubuntu/usr/bin/tar"
+  },
+  {
+   "src": "f/usr/bin/gzip",
+   "dest": "/linux/ubuntu/usr/bin/gzip"
+  },
+  {
+   "src": "f/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+   "dest": "/linux/ubuntu/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2"
+  },
+  {
+   "src": "f/usr/lib/x86_64-linux-gnu/libc.so.6",
+   "dest": "/linux/ubuntu/usr/lib/x86_64-linux-gnu/libc.so.6"
+  },
+  {
+   "src": "f/usr/lib/x86_64-linux-gnu/libacl.so.1.1.2302",
+   "dest": "/linux/ubuntu/usr/lib/x86_64-linux-gnu/libacl.so.1.1.2302"
+  },
+  {
+   "src": "f/usr/lib/x86_64-linux-gnu/libselinux.so.1",
+   "dest": "/linux/ubuntu/usr/lib/x86_64-linux-gnu/libselinux.so.1"
+  },
+  {
+   "src": "f/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.11.2",
+   "dest": "/linux/ubuntu/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.11.2"
+  },
+  {
+   "src": "f/radix-base.tar.gz",
+   "dest": "/linux/ubuntu/radix-base.tar.gz",
+   "parts": [
+    "f/radix-base.tar.gz.p0",
+    "f/radix-base.tar.gz.p1",
+    "f/radix-base.tar.gz.p2",
+    "f/radix-base.tar.gz.p3"
+   ]
+  }
+ ]
+}
