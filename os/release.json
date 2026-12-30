@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r179",
+ "version": "r180",
  "abi": 3,
- "date": "2026-12-29",
- "notes": "Fixes r178's installer not starting.",
+ "date": "2026-12-30",
+ "notes": "Many more file slots on your disk (no reformat). Back up important files first. Restart after installing.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -582,10 +582,10 @@
    "size": 100
   },
   {
-   "path": "os/26/2606885ddab0219379f35a25f1df2cc0f4063dcd",
+   "path": "os/eb/eb0ae0d01372dab471dc7d569c3ce85de754486d",
    "dest": "/system/boot/swirlcore.boot.elf",
-   "sha256": "2606885ddab0219379f35a25f1df2cc0f4063dcdc33c1bda01d1833d29a0d090",
-   "size": 984176
+   "sha256": "eb0ae0d01372dab471dc7d569c3ce85de754486d811b5ec46c0d60069e12d984",
+   "size": 988592
   },
   {
    "path": "os/82/82a140def807217c92dc9172603066a878a66439",
