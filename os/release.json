@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r184",
+ "version": "r185",
  "abi": 3,
  "date": "2026-12-30",
- "notes": "neofetch shows the Tornado kernel and a RadixOS logo.",
+ "notes": "apt installs no longer fail on libc-bin; file locking added.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -582,9 +582,9 @@
    "size": 100
   },
   {
-   "path": "os/80/8019efa5af2a4bfe846dfb2e3713f578cdc6da74",
+   "path": "os/92/925c30fd144f1e3bf9185d5039bed6316b60a02c",
    "dest": "/system/boot/swirlcore.boot.elf",
-   "sha256": "8019efa5af2a4bfe846dfb2e3713f578cdc6da74a938a22e089030ea21c4e605",
+   "sha256": "925c30fd144f1e3bf9185d5039bed6316b60a02ce72daf9b775cd0a6b27263a5",
    "size": 1006840
   },
   {
