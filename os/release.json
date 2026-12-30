@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r182",
+ "version": "r183",
  "abi": 3,
  "date": "2026-12-30",
- "notes": "Important: moving files to another folder (incl. Recycle Bin) no longer damages them; startup repair rescues affected files. Fixes apt update.",
+ "notes": "Real uptime, CPU and memory for Linux apps, and they now see the OS as RadixOS.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -582,9 +582,9 @@
    "size": 100
   },
   {
-   "path": "os/03/03a837f6a695fe9906b07cda3dfe0983d01d3ecf",
+   "path": "os/60/60ee9b8943831b9048a3019d85333a3f5f328536",
    "dest": "/system/boot/swirlcore.boot.elf",
-   "sha256": "03a837f6a695fe9906b07cda3dfe0983d01d3ecf58f02e0aa5a609659c98909b",
+   "sha256": "60ee9b8943831b9048a3019d85333a3f5f328536f0824456ca1acff29a24ff69",
    "size": 1006808
   },
   {
