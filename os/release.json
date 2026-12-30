@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r181",
+ "version": "r182",
  "abi": 3,
  "date": "2026-12-30",
- "notes": "Terminal now has a real TTY (nano, password prompts, Ctrl+C work) and apt support: install APT from the Store, then run apt update.",
+ "notes": "Important: moving files to another folder (incl. Recycle Bin) no longer damages them; startup repair rescues affected files. Fixes apt update.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -582,10 +582,10 @@
    "size": 100
   },
   {
-   "path": "os/56/564395834551363b36a847850eec591a3ccadf20",
+   "path": "os/03/03a837f6a695fe9906b07cda3dfe0983d01d3ecf",
    "dest": "/system/boot/swirlcore.boot.elf",
-   "sha256": "564395834551363b36a847850eec591a3ccadf2033451b8fe146dffda1b6b7a7",
-   "size": 1002240
+   "sha256": "03a837f6a695fe9906b07cda3dfe0983d01d3ecf58f02e0aa5a609659c98909b",
+   "size": 1006808
   },
   {
    "path": "os/82/82a140def807217c92dc9172603066a878a66439",
