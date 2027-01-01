@@ -28,17 +28,17 @@ while [ $try -lt 4 ]; do
   /usr/bin/Xvfb :$INST +iglx -screen 0 ${SZ}x24 -nolisten tcp -noreset > /system/debug/browser-xvfb-log$INST.txt 2>&1 &
   XPID=$!
   n=0
-  while [ $n -lt 40 ]; do
+  while [ $n -lt 200 ]; do
     if /usr/bin/xdpyinfo > /dev/null 2>&1; then break 2; fi
     kill -0 $XPID 2> /dev/null || break
-    /usr/bin/sleep 1; n=$((n+1))
+    /usr/bin/sleep 0.2; n=$((n+1))
   done
   try=$((try+1))
 done
 # browser 1.7.0: one clipboard for SwirlOS and this X server (copy here, paste in SwirlOS and back)
 /usr/bin/swirl-clipd :$INST 2> /system/debug/clipd$INST.txt &
 ( while :; do /usr/bin/xbridge /tmp/.X11-unix/X$INST >> /tmp/xb$INST.log 2>&1; /usr/bin/sleep 2; done ) &
-/usr/bin/sleep 1
+/usr/bin/sleep 0.3
 # browser 1.6.3: DNS over HTTPS helper for SwirlOS's DNS stub (r194): networks that never answer
 # some plain DNS questions (Discord's remote-auth-gateway.discord.gg) still get answers over HTTPS.
 /usr/bin/swirl-doh 2> /system/debug/doh-log$INST.txt &
