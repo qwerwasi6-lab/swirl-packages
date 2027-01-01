@@ -1,9 +1,9 @@
 {
  "name": "RadixOS",
- "version": "r186",
+ "version": "r187",
  "abi": 3,
- "date": "2026-12-30",
- "notes": "apt: packages containing shortcut files now unpack.",
+ "date": "2027-01-01",
+ "notes": "Apps load faster: bigger disk cache and read-ahead. Update your Linux apps in the Store too for shorter launch waits.",
  "files": [
   {
    "path": "os/3d/3dd474afe84785a88ab9efd3ff2e99ab7d1d6d8e",
@@ -582,10 +582,10 @@
    "size": 100
   },
   {
-   "path": "os/0e/0e91bfa381526dfae5d7037f428918dbaadd2fcf",
+   "path": "os/87/87bf715d58d6007000a4fe53bbd6c9818a400ab7",
    "dest": "/system/boot/swirlcore.boot.elf",
-   "sha256": "0e91bfa381526dfae5d7037f428918dbaadd2fcfe8890b56e39eafb5371ad072",
-   "size": 1006840
+   "sha256": "87bf715d58d6007000a4fe53bbd6c9818a400ab75a5019d00ee0f7300a727bf2",
+   "size": 999120
   },
   {
    "path": "os/82/82a140def807217c92dc9172603066a878a66439",
